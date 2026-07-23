@@ -1,0 +1,61 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+    color: #212529;
+}
+
+.pizarra {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    background-color: #e9ecef;
+    border: 2px solid #ced4da;
+    color: #495057;
+    font-weight: bold;
+    padding: 8px;
+    letter-spacing: 2px;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 8px;
+    margin: auto;
+}
+
+td {
+    width: 140px;
+    height: 100px;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    font-weight: bold;
+    color: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+td .coordenada {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.8;
+    margin-bottom: 4px;
+}
+
+.color-0 {
+    background-color: #2d6cdf; 
+}
+
+.color-1 {
+    background-color: #2fa36b; 
+}
+
+.color-2 {
+    background-color: #f0a202; 
+}

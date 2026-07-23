@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa de Asientos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Mapa de Asientos</h1>
+
+    <!-- Pizarra opcional -->
+    <div class="pizarra">
+        PIZARRA
+    </div>
+
+    <table>
+        {% for fila in range(filas) %}
+            <tr>
+                {% for columna in range(columnas) %}
+                    <td class="color-{{ (fila + columna) % 3 }}">
+                        <span class="coordenada">F{{ fila + 1 }}-C{{ columna + 1 }}</span>
+                        {{ estudiantes[(fila * columnas) + columna] }}
+                    </td>
+                {% endfor %}
+            </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
